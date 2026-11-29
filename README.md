@@ -21,7 +21,8 @@
 
 ### EduVanta – Capstone Project
 
-[View Repository](https://github.com/himanshu-chaudhary1/EduVanta)
+[View Repository](https://github.com/himanshu-chaudhary1/EduVanta-capstone-project)
+
 
 An educational web project developed as part of my capstone, focused on providing a useful and interactive learning experience.
 
